@@ -1,0 +1,16 @@
+.btn-orange {
+	background-color: #E8501A;
+	color: white;
+	padding: 15px 32px;
+	border-radius: 100px;
+	font-family: 'DM Sans', sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.btn-orange:hover {
+	background-color: #B83A0F;
+	color: white;
+} 
